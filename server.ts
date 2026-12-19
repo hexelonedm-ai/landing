@@ -42,7 +42,7 @@ app.get("/api/razorpay/config", (req, res) => {
 // 2. API: Create Razorpay Order
 app.post("/api/razorpay/create-order", async (req, res) => {
   const { amount } = req.body;
-  const targetAmount = Number(amount) || 8000;
+  const targetAmount = Number(amount) || 9999;
 
   try {
     const rp = getRazorpayInstance();
